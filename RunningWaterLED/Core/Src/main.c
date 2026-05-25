@@ -94,10 +94,7 @@ int main(void)
   /* USER CODE BEGIN WHILE */
   while (1)
   {
-    /* USER CODE END WHILE */
-
-    /* USER CODE BEGIN 3 */
-    HAL_GPIO_TogglePin(GPIOA, GPIO_PIN_1);
+	HAL_GPIO_TogglePin(GPIOA, GPIO_PIN_1);
     HAL_Delay(500);
     HAL_GPIO_TogglePin(GPIOA, GPIO_PIN_3);
     HAL_Delay(500);
@@ -107,6 +104,10 @@ int main(void)
     HAL_Delay(500);
     HAL_GPIO_TogglePin(GPIOB, GPIO_PIN_1);
     HAL_Delay(500);
+    /* USER CODE END WHILE */
+
+    /* USER CODE BEGIN 3 */
+    
   }
   /* USER CODE END 3 */
 }
